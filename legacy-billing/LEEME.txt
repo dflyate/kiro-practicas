@@ -1,0 +1,9 @@
+FACTURACION NOCTURNA (legacy-billing)
+
+Corre todas las noches con el archivo que deja bodega.
+
+  javac -d out src/main/java/com/colibri/billing/*.java
+  java -cp out com.colibri.billing.FactBatch data/envios_2019.csv
+
+Cualquier cambio de tarifas consultarlo antes con Contabilidad.
+Contacto: jmartinez (ya no trabaja aqui)

@@ -1,0 +1,26 @@
+# Node
+node_modules/
+dist/
+coverage/
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+ops-scripts/out/
+
+# Java
+legacy-billing/out/
+target/
+*.class
+
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
