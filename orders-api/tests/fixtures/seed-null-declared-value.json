@@ -1,0 +1,19 @@
+[
+  {
+    "id": "ORD-TEST-001",
+    "trackingCode": "CE-261110-TEST01-0",
+    "customerId": "C-0007",
+    "customerTier": "STANDARD",
+    "recipientName": "Óscar Benítez",
+    "destinationCity": "La Libertad",
+    "zone": "NACIONAL",
+    "weightKg": 3.1,
+    "declaredValue": null,
+    "express": false,
+    "fragile": false,
+    "shippingCost": 8.4,
+    "status": "IN_TRANSIT",
+    "createdAt": "2026-11-10T14:05:00.000Z",
+    "legacyRef": "G-190233"
+  }
+]

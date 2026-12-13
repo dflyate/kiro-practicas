@@ -15,7 +15,13 @@ export class InMemoryOrderRepository implements OrderRepository {
     const seed = JSON.parse(readFileSync(filePath, 'utf8')) as Order[];
     const repository = new InMemoryOrderRepository();
     for (const order of seed) {
-      repository.orders.set(order.id, order);
+      // Los registros migrados desde legacy-billing pueden llegar sin valor declarado.
+      // Se normaliza a 0, igual que el sistema de facturación anterior.
+      const normalized: Order = {
+        ...order,
+        declaredValue: order.declaredValue ?? 0,
+      };
+      repository.orders.set(normalized.id, normalized);
     }
     repository.sequence = seed.length;
     return repository;

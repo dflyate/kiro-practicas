@@ -45,6 +45,7 @@ Comandos de calidad:
 npm test             # pruebas (Vitest)
 npm run lint         # ESLint
 npm run typecheck    # TypeScript sin emitir archivos
+npm run check        # lint + typecheck + test en secuencia (igual que el CI)
 ```
 
 ### Scripts de operaciones

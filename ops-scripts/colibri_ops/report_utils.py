@@ -45,7 +45,7 @@ def filter_by_date_range(
     """Pedidos creados entre start y end, ambos días inclusive."""
     if start > end:
         raise ValueError("La fecha inicial no puede ser posterior a la final.")
-    return [order for order in orders if start <= order_date(order) < end]
+    return [order for order in orders if start <= order_date(order) <= end]
 
 
 def parse_money(value: Any) -> Decimal:
